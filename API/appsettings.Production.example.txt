@@ -1,0 +1,12 @@
+﻿# Deployment notes (DALEEL / دليل)
+# This file is for local reference. DO NOT put real secrets here.
+#
+# Production config is provided via environment variables / hosting control panel:
+#   ConnectionStrings__ConnectionString = <SQL Server connection string from MonsterASP>
+#   Jwt__Key = <LONG RANDOM SECRET (>=32 chars)>
+#   Jwt__Issuer = AdsPlatform
+#   Jwt__Audience = AdsPlatformUsers
+#   Jwt__DurationInMinutes = 60
+#   Cors__AllowedOrigins__0 = https://<your-site>.runasp.net
+#   Seed__Admin__Enabled = false   (keep false in production unless you intentionally seed once)
+#   ASPNETCORE_ENVIRONMENT = Production
